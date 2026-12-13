@@ -1,4 +1,4 @@
- 
+
 <!doctype html>
 <html lang="ca">
 <head>
@@ -6,12 +6,19 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#171b21">
   <title>Moto Club - Responsable (proves)</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icon.png">
-  <link rel="apple-touch-icon" href="icon.png">
+
+  <link rel="manifest" href="manifest.webmanifest?v=2">
+  <link rel="icon" href="icon.png?v=2">
+  <link rel="apple-touch-icon" href="icon.png?v=2">
 
   <script>
-    window.location.replace("https://script.google.com/a/macros/grupeina.com/s/AKfycbwnyCllGzNVrUk7_w8DsQrrG0GiMekDS5_m2UY8OfTeH8KSGtElteJ9HnH-_sdvDwNq/exec?view=responsable");
+    const params = new URLSearchParams(window.location.search);
+
+    if (params.has("install")) {
+      window.history.replaceState(null, "", window.location.pathname);
+    } else {
+      window.location.replace("https://script.google.com/a/macros/grupeina.com/s/AKfycbwnyCllGzNVrUk7_w8DsQrrG0GiMekDS5_m2UY8OfTeH8KSGtElteJ9HnH-_sdvDwNq/exec?view=responsable");
+    }
   </script>
 
   <style>
@@ -24,9 +31,10 @@
 </head>
 <body>
   <main>
-    <img src="icon.png" alt="Moto Club">
+    <img src="icon.png?v=2" alt="Moto Club">
     <h1>Moto Club Sant Hilari</h1>
-    <p>Obrint l’àrea responsable...</p>
+    <p>Àrea responsable</p>
+    <p>Per instal·lar l'APP, afegeix aquesta pàgina a la pantalla d'inici del mòbil.</p>
     <a href="https://script.google.com/a/macros/grupeina.com/s/AKfycbwnyCllGzNVrUk7_w8DsQrrG0GiMekDS5_m2UY8OfTeH8KSGtElteJ9HnH-_sdvDwNq/exec?view=responsable">Obrir l’àrea responsable</a>
   </main>
 </body>
